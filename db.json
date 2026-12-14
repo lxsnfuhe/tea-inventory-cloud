@@ -356,6 +356,22 @@
           "status": "未拆封",
           "awakeningQty": 0,
           "note": ""
+        },
+        {
+          "name": "莽枝",
+          "brand": "金王",
+          "model": "150g",
+          "year": "2004",
+          "origin": "莽枝",
+          "spec": "散茶",
+          "quantity": 150,
+          "unitWeight": 150,
+          "unitPrice": 6,
+          "purchaseDate": "2026-09-14",
+          "location": "金王仓库",
+          "status": "未拆封",
+          "awakeningQty": 0,
+          "note": ""
         }
       ],
       "六堡": [],
