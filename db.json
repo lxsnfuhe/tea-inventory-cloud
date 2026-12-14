@@ -340,6 +340,22 @@
           "status": "未拆封",
           "awakeningQty": 0,
           "note": ""
+        },
+        {
+          "name": "南糯",
+          "brand": "金王",
+          "model": "375克饼",
+          "year": "2007",
+          "origin": "南糯",
+          "spec": "饼茶",
+          "quantity": 5,
+          "unitWeight": 375,
+          "unitPrice": 1059,
+          "purchaseDate": "2026-12-14",
+          "location": "金王仓库",
+          "status": "未拆封",
+          "awakeningQty": 0,
+          "note": ""
         }
       ],
       "六堡": [],
