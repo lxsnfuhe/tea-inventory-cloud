@@ -365,7 +365,7 @@
           "origin": "莽枝",
           "spec": "散茶",
           "quantity": 150,
-          "unitWeight": 150,
+          "unitWeight": 1,
           "unitPrice": 6,
           "purchaseDate": "2026-09-14",
           "location": "金王仓库",
